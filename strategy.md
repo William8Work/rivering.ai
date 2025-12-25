@@ -99,4 +99,114 @@ Rivering.ai’s moats deepen naturally over time, like a river carving its path.
 | Idea → live site in minutes | New streams form easily | Removes skill barriers |
 | Closed-loop AI | River reshapes itself | Learns from money, not clicks |
 | Credits offset fees | Water cycles back | Locks in retention |
-| Cross-store intent data | Deep river memory | E
+| Cross-store intent data | Deep river memory | Emerges only with scale |
+
+These moats **compound**, rather than reset each quarter.
+
+---
+
+## Page 6 — Membership & Economics: Sustaining the Flow
+
+**Membership fees are not tolls.**  
+They are the cost of maintaining a healthy river.
+
+### Membership Tiers (Illustrative)
+- **Base:** Enter the river, shop, earn credits  
+- **Pro:** Create ideas and launch streams  
+- **Power:** Shape the flow with scale, speed, and analytics  
+
+**Credits & refunds:**
+- Earned through participation and performance
+- Automatically offset membership and AI usage fees
+- Keep value circulating within the ecosystem
+
+**Economic rule:**  
+> The river never gives more than it carries.
+
+---
+
+## Page 7 — AI Strategy: Intelligent Current, Not a Flood
+
+AI is the **current**, not the destination.
+
+### Principles
+- Cost-aware execution
+- Performance-driven regeneration
+- Aggressive caching and pruning
+
+AI responsibilities:
+- Generate content
+- Publish and distribute
+- Measure real revenue impact
+- Strengthen productive paths, abandon weak ones
+
+Like a river:
+> Successful channels deepen; unproductive ones dry up.
+
+---
+
+## Page 8 — Go-To-Market: Let the River Attract
+
+Growth is **organic, not forced**.
+
+### Early Strategy
+- Invite-only beta
+- “Launch your first stream free”
+- Emphasis on visible member success stories
+
+### Growth Drivers
+- Credits paying for membership
+- Shareable proof of participation
+- Social and SEO compounding
+
+Rivering.ai grows by **pull**, not push.
+
+---
+
+## Page 9 — Risk Management: Avoiding Dams
+
+| Risk | River Response |
+|----|----|
+| SEO volatility | Multi-channel flow (SEO + social) |
+| AI cost spikes | Throttling, quotas, caching |
+| Affiliate dependency | Many merchant tributaries |
+| Churn | Credits recycle value |
+| Regulatory risk | Credits & refunds, no speculation |
+
+**Design principle:**  
+Resilience over optimization.
+
+---
+
+## Page 10 — Milestones: First 12 Months of Flow
+
+### Months 0–3 — Source Formation
+- Core platform MVP
+- 5–10 anchor merchants
+- Credit ledger live
+
+### Months 3–6 — Stream Creation
+- Idea → campaign automation
+- Credits offset membership fees
+- Pro tier launch
+
+### Months 6–9 — Self-Shaping Flow
+- Closed-loop AI optimization
+- Distribution intelligence
+- Cost-aware scaling
+
+### Months 9–12 — Collective Intelligence
+- Cross-store intent graph emerges
+- Business membership pilots
+- Platform flywheel fully engaged
+
+---
+
+## Closing Reflection
+> Rivers don’t promise shortcuts.  
+> They promise continuity, growth, and life.
+
+Rivering.ai builds a system where:
+- Participation matters  
+- Growth compounds  
+- And success flows back to everyone who joins the journey
